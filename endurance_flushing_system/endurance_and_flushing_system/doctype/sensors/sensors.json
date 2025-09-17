@@ -1,0 +1,45 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-07 12:25:44.570187",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "sensor",
+  "label",
+  "sensor_group"
+ ],
+ "fields": [
+  {
+   "fieldname": "sensor",
+   "fieldtype": "Link",
+   "label": "Sensor",
+   "options": "Sensor"
+  },
+  {
+   "fetch_from": "sensor.custom_sensor_label",
+   "fieldname": "label",
+   "fieldtype": "Data",
+   "label": "Label"
+  },
+  {
+   "fetch_from": "sensor.custom_sensor_group",
+   "fieldname": "sensor_group",
+   "fieldtype": "Data",
+   "label": "Group"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-08-07 12:31:02.932687",
+ "modified_by": "Administrator",
+ "module": "Endurance and Flushing System",
+ "name": "sensors",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

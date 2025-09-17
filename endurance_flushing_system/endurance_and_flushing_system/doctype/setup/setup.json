@@ -1,0 +1,58 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:setup_name",
+ "creation": "2025-08-07 12:17:13.053641",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "setup_name",
+  "is_on",
+  "sensors"
+ ],
+ "fields": [
+  {
+   "fieldname": "setup_name",
+   "fieldtype": "Data",
+   "label": "Setup Name",
+   "unique": 1
+  },
+  {
+   "fieldname": "sensors",
+   "fieldtype": "Table",
+   "label": "sensors",
+   "options": "sensors"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_on",
+   "fieldtype": "Check",
+   "label": "is on"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-20 15:25:57.670058",
+ "modified_by": "Administrator",
+ "module": "Endurance and Flushing System",
+ "name": "Setup",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
